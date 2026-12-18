@@ -48,14 +48,6 @@
         linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
       background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
     }
-    /* Custom dashed dropzone styling */
-    .media-slot {
-      transition: all 0.2s ease;
-    }
-    .media-slot:hover {
-      border-color: #0284c7;
-      background-color: #f0f9ff;
-    }
   </style>
 </head>
 <body class="bg-blueprint text-slate-800 font-sans antialiased selection:bg-sky-600 selection:text-white">
@@ -77,7 +69,7 @@
         <a href="#projects" class="hover:text-white transition">Projects</a>
         <a href="#skills" class="hover:text-white transition">Skills</a>
         <a href="#contact" class="hover:text-white transition">Contact</a>
-        <a href="#resume-placeholder" onclick="showToast('Link your resume PDF file (e.g., Logan_Rogers_Resume.pdf) in the href attribute.'); return false;"
+        <a href="Logan_Rogers_Resume.pdf" target="_blank" rel="noopener noreferrer"
            class="px-3.5 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-mono text-xs font-semibold transition flex items-center gap-1.5">
           <i class="fa-regular fa-file-lines"></i> Resume PDF
         </a>
@@ -94,7 +86,7 @@
       <a href="#projects" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Projects</a>
       <a href="#skills" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Skills</a>
       <a href="#contact" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Contact</a>
-      <a href="#resume-placeholder" onclick="showToast('Link your resume PDF file (e.g., Logan_Rogers_Resume.pdf) in the href attribute.'); return false;"
+      <a href="Logan_Rogers_Resume.pdf" target="_blank" rel="noopener noreferrer"
          class="block px-3 py-2 rounded-lg text-sm font-mono font-semibold text-sky-400 hover:bg-slate-800">
         <i class="fa-regular fa-file-lines mr-1.5"></i> Resume PDF
       </a>
@@ -128,22 +120,19 @@
             <i class="fa-solid fa-arrow-down text-xs"></i>
           </a>
 
-          <!-- GitHub URL -->
           <a href="https://github.com/loganrogers239" target="_blank" rel="noopener noreferrer"
              class="px-4 py-3 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-200 font-medium text-sm transition flex items-center gap-2">
             <i class="fa-brands fa-github text-base"></i>
             <span>GitHub</span>
           </a>
 
-          <!-- LinkedIn URL -->
           <a href="https://www.linkedin.com/in/logan-rogers-5932a4351/" target="_blank" rel="noopener noreferrer"
              class="px-4 py-3 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-200 font-medium text-sm transition flex items-center gap-2">
             <i class="fa-brands fa-linkedin text-base text-sky-400"></i>
             <span>LinkedIn</span>
           </a>
 
-          <!-- REPLACE WITH YOUR RESUME PDF PATH -->
-          <a href="#resume-placeholder" onclick="showToast('Update href with your Resume PDF filename when hosting.'); return false;"
+          <a href="Logan_Rogers_Resume.pdf" target="_blank" rel="noopener noreferrer"
              class="px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-300 font-mono text-xs transition flex items-center gap-2">
             <i class="fa-solid fa-file-pdf text-red-400"></i>
             <span>Resume.pdf</span>
@@ -205,7 +194,7 @@
           </h3>
 
           <p class="mt-3 text-slate-600 leading-relaxed text-sm sm:text-base">
-            Designed, simulated, and fabricated a custom surfboard paired with custom-engineered hydrodynamic center and side fins. Modeled foil geometry in SolidWorks and validated structural stiffness and hydrodynamic side-force generation using Static FEA and SolidWorks Flow Simulation (CFD) prior to composite fabrication.
+            Designed, simulated, and fabricated a custom surfboard paired with custom-engineered hydrodynamic center and side fins. Chose a fish design specifically for Wilmington, NC waves, leaving extra foam for extra paddle power, and glassed over the board with epoxy and 4oz fiberglass cloth. Modeled foil geometry in SolidWorks and validated structural stiffness and hydrodynamic side-force generation using Static FEA and SolidWorks Flow Simulation (CFD).
           </p>
 
           <!-- Embedded SolidWorks Simulation Media Grid (3 Cards) -->
@@ -214,17 +203,11 @@
             <figure class="rounded-xl border border-slate-200 bg-slate-900 overflow-hidden shadow-sm flex flex-col">
               <div class="relative aspect-video bg-slate-100 overflow-hidden group">
                 <img
-                  src="image_1e597e.jpg"
+                  src="FEA Fin Pic.png"
                   alt="SolidWorks FEA Static Displacement Plot for Surfboard Fin"
-                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/38bdf8?text=SolidWorks+FEA+Displacement+(image_1e597e.jpg)';"
+                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/38bdf8?text=FEA+Fin+Pic.png';"
                   class="preview-element w-full h-full object-cover"
                 />
-                <!-- Subtle Replace Media Button -->
-                <label class="absolute top-2.5 right-2.5 z-20 px-2.5 py-1 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white text-[11px] font-mono cursor-pointer backdrop-blur-sm border border-slate-700/80 opacity-85 hover:opacity-100 transition flex items-center gap-1.5">
-                  <i class="fa-solid fa-arrows-rotate text-sky-400"></i>
-                  <span>Replace media</span>
-                  <input type="file" accept="image/*,video/*" onchange="previewMedia(this, true)" class="hidden" />
-                </label>
               </div>
               <figcaption class="px-4 py-3 bg-slate-900 text-slate-200 text-xs font-mono leading-relaxed border-t border-slate-800">
                 <span class="text-sky-400 font-semibold">FIG 1.1 //</span> SolidWorks Static FEA — Tip Displacement Distribution under Hydrodynamic Side Load (PETG + Fiberglass)
@@ -235,20 +218,14 @@
             <figure class="rounded-xl border border-slate-200 bg-slate-900 overflow-hidden shadow-sm flex flex-col">
               <div class="relative aspect-video bg-slate-100 overflow-hidden group">
                 <img
-                  src="image_1e6004.jpg"
+                  src="CFDFIN2.png"
                   alt="SolidWorks Flow Simulation CFD Pressure Contours and Flow Trajectories"
-                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/38bdf8?text=SolidWorks+CFD+Flow+Simulation+(image_1e6004.jpg)';"
+                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/38bdf8?text=CFDFIN2.png';"
                   class="preview-element w-full h-full object-cover"
                 />
-                <!-- Subtle Replace Media Button -->
-                <label class="absolute top-2.5 right-2.5 z-20 px-2.5 py-1 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white text-[11px] font-mono cursor-pointer backdrop-blur-sm border border-slate-700/80 opacity-85 hover:opacity-100 transition flex items-center gap-1.5">
-                  <i class="fa-solid fa-arrows-rotate text-sky-400"></i>
-                  <span>Replace media</span>
-                  <input type="file" accept="image/*,video/*" onchange="previewMedia(this, true)" class="hidden" />
-                </label>
               </div>
               <figcaption class="px-4 py-3 bg-slate-900 text-slate-200 text-xs font-mono leading-relaxed border-t border-slate-800">
-                <span class="text-sky-400 font-semibold">FIG 1.2 //</span> SolidWorks Flow Simulation (CFD) — Surface Pressure Contours, Flow Trajectories &amp; Converged Side Force (~70 N at 12° Turn Angle, ~4–6 ft wave velocity)
+                <span class="text-sky-400 font-semibold">FIG 1.2 //</span> SolidWorks Flow Simulation (CFD) — Surface Pressure Contours, Flow Trajectories &amp; Converged Side Force (~70 N at 12° Turn Angle, ~4–6 ft Wave Velocity)
               </figcaption>
             </figure>
 
@@ -256,42 +233,30 @@
             <figure class="rounded-xl border border-slate-200 bg-slate-900 overflow-hidden shadow-sm flex flex-col">
               <div class="relative aspect-video bg-slate-100 overflow-hidden group">
                 <img
-                  src="IMG_0773.jpg"
-                  alt="Custom shaped swallowtail fish surfboard blank"
-                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/38bdf8?text=Custom+Surfboard+Shape+(IMG_0773.jpg)';"
+                  src="Surfboard.jpg"
+                  alt="Custom shaped swallowtail fish surfboard"
+                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/38bdf8?text=Surfboard.jpg';"
                   class="preview-element w-full h-full object-cover"
                 />
-                <!-- Subtle Replace Media Button -->
-                <label class="absolute top-2.5 right-2.5 z-20 px-2.5 py-1 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white text-[11px] font-mono cursor-pointer backdrop-blur-sm border border-slate-700/80 opacity-85 hover:opacity-100 transition flex items-center gap-1.5">
-                  <i class="fa-solid fa-arrows-rotate text-sky-400"></i>
-                  <span>Replace media</span>
-                  <input type="file" accept="image/*,video/*" onchange="previewMedia(this, true)" class="hidden" />
-                </label>
               </div>
               <figcaption class="px-4 py-3 bg-slate-900 text-slate-200 text-xs font-mono leading-relaxed border-t border-slate-800">
-                <span class="text-sky-400 font-semibold">FIG 1.3 //</span> Physical Build — Custom Shaped Swallowtail Fish Surfboard Blank Ready for Glassing
+                <span class="text-sky-400 font-semibold">FIG 1.3 //</span> Physical Build — Custom Shaped Swallowtail Fish Surfboard (Extra Foam, Epoxy + 4oz Fiberglass Cloth)
               </figcaption>
             </figure>
           </div>
 
           <!-- Technical Breakdown -->
-          <div class="mt-6 pt-6 border-t border-slate-100 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+          <div class="mt-6 pt-6 border-t border-slate-100 grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
             <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70">
-              <h4 class="font-semibold text-slate-900 text-xs font-mono uppercase tracking-wider text-sky-700 mb-1.5">12° Turn CFD Flow Analysis</h4>
+              <h4 class="font-semibold text-xs font-mono uppercase tracking-wider text-sky-700 mb-1.5">12° Turn CFD Flow Analysis</h4>
               <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Simulated high-speed wave flow at a 12° yaw/turn angle for approximately a 4–6 ft wave velocity in SolidWorks Flow Simulation, mapping surface pressure gradients, wake trajectories, and ~70 N converged side force.
+                Simulated high-speed wave flow approximating a 4–6 ft wave velocity at a 12° yaw/turn angle in SolidWorks Flow Simulation, mapping surface pressure gradients, wake trajectories, and ~70 N converged side force.
               </p>
             </div>
             <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70">
-              <h4 class="font-semibold text-slate-900 text-xs font-mono uppercase tracking-wider text-sky-700 mb-1.5">PETG + Fiberglass FEA</h4>
+              <h4 class="font-semibold text-xs font-mono uppercase tracking-wider text-sky-700 mb-1.5">PETG + Fiberglass FEA</h4>
               <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
                 Applied hydrodynamic pressure loads to a fixed-base static FEA model of the PETG + fiberglass layup to verify tip deflection (~0.60 mm max) and safety margins.
-              </p>
-            </div>
-            <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70">
-              <h4 class="font-semibold text-slate-900 text-xs font-mono uppercase tracking-wider text-sky-700 mb-1.5">Surfboard Design &amp; Glassing</h4>
-              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Selected a swallowtail fish shape tailored for Wilmington, NC waves, keeping extra foam for added paddle power, and glassed the board with epoxy resin and 4 oz fiberglass cloth.
               </p>
             </div>
           </div>
@@ -320,7 +285,6 @@
             <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">
               Autonomous Subject-Tracking Drone (DJI Mavic Mini + Apple Vision)
             </h3>
-            <!-- GitHub URL -->
             <a href="https://github.com/loganrogers239" target="_blank" rel="noopener noreferrer"
                class="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-sky-700 hover:text-sky-900 shrink-0">
               <i class="fa-brands fa-github"></i> View Source Repo <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
@@ -337,17 +301,11 @@
             <figure class="rounded-xl border border-slate-200 bg-slate-900 overflow-hidden shadow-sm flex flex-col">
               <div class="relative aspect-video bg-slate-100 overflow-hidden group">
                 <img
-                  src="IMG_0780.jpg"
+                  src="AutoTrackDrone.jpg"
                   alt="DJI Mavic Mini iOS App Live Auto-Tracking HUD"
-                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/818cf8?text=Auto+Track+ON+HUD+(IMG_0780.jpg)';"
+                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/818cf8?text=AutoTrackDrone.jpg';"
                   class="preview-element w-full h-full object-cover"
                 />
-                <!-- Subtle Replace Media Button -->
-                <label class="absolute top-2.5 right-2.5 z-20 px-2.5 py-1 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white text-[11px] font-mono cursor-pointer backdrop-blur-sm border border-slate-700/80 opacity-85 hover:opacity-100 transition flex items-center gap-1.5">
-                  <i class="fa-solid fa-arrows-rotate text-indigo-400"></i>
-                  <span>Replace media</span>
-                  <input type="file" accept="image/*,video/*" onchange="previewMedia(this, true)" class="hidden" />
-                </label>
               </div>
               <figcaption class="px-4 py-3 bg-slate-900 text-slate-200 text-xs font-mono leading-relaxed border-t border-slate-800">
                 <span class="text-indigo-400 font-semibold">FIG 2.1 //</span> Auto Track Active — Live Subject Lock, Pitch/Yaw Velocity &amp; Altitude Floor Controls (11 SAT, 5.1m Alt)
@@ -358,17 +316,11 @@
             <figure class="rounded-xl border border-slate-200 bg-slate-900 overflow-hidden shadow-sm flex flex-col">
               <div class="relative aspect-video bg-slate-100 overflow-hidden group">
                 <img
-                  src="IMG_0779.jpg"
+                  src="Drone.jpg"
                   alt="DJI Mavic Mini iOS App Target Lock and Telemetry Overlay"
-                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/818cf8?text=Target+Lock+HUD+(IMG_0779.jpg)';"
+                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/818cf8?text=Drone.jpg';"
                   class="preview-element w-full h-full object-cover"
                 />
-                <!-- Subtle Replace Media Button -->
-                <label class="absolute top-2.5 right-2.5 z-20 px-2.5 py-1 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white text-[11px] font-mono cursor-pointer backdrop-blur-sm border border-slate-700/80 opacity-85 hover:opacity-100 transition flex items-center gap-1.5">
-                  <i class="fa-solid fa-arrows-rotate text-indigo-400"></i>
-                  <span>Replace media</span>
-                  <input type="file" accept="image/*,video/*" onchange="previewMedia(this, true)" class="hidden" />
-                </label>
               </div>
               <figcaption class="px-4 py-3 bg-slate-900 text-slate-200 text-xs font-mono leading-relaxed border-t border-slate-800">
                 <span class="text-indigo-400 font-semibold">FIG 2.2 //</span> Target Lock &amp; Hold State — Real-Time Flight Telemetry Log, RTH &amp; Emergency Stop Interface (12 SAT, 3.5m Alt)
@@ -379,21 +331,21 @@
           <!-- Technical Breakdown -->
           <div class="mt-6 pt-6 border-t border-slate-100 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
             <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70">
-              <h4 class="font-semibold text-slate-900 text-xs font-mono uppercase tracking-wider text-indigo-700 mb-1.5">Vision + DJI SDK Pipeline</h4>
+              <h4 class="font-semibold text-xs font-mono uppercase tracking-wider text-indigo-700 mb-1.5">Vision + DJI SDK Pipeline</h4>
               <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
                 Streamed live FPV video frames from the DJI Mavic Mini into Apple’s Vision framework (<code class="text-xs bg-slate-200/70 px-1 rounded">VNTrackObjectRequest</code>) for low-latency subject lock.
               </p>
             </div>
             <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70">
-              <h4 class="font-semibold text-slate-900 text-xs font-mono uppercase tracking-wider text-indigo-700 mb-1.5">Vision-to-Flight Control</h4>
+              <h4 class="font-semibold text-xs font-mono uppercase tracking-wider text-indigo-700 mb-1.5">Vision-to-Flight Control</h4>
               <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
                 Mapped real-time bounding-box centroid offset and target scale error into proportional flight stick commands and gimbal pitch adjustments.
               </p>
             </div>
             <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70">
-              <h4 class="font-semibold text-slate-900 text-xs font-mono uppercase tracking-wider text-indigo-700 mb-1.5">Autopilot Fail-Safes</h4>
+              <h4 class="font-semibold text-xs font-mono uppercase tracking-wider text-indigo-700 mb-1.5">Flight Fail-Safes &amp; Limits</h4>
               <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Built in Return-to-Home (RTH) recovery, instant manual override to hand control back to the pilot at any time, and capped autopilot flight speed limits to keep autonomous tracking safe and predictable.
+                Built in safety fail-safes including Return-to-Home (RTH), instant manual override, and limiting the maximum speed at which the drone flies during autopilot tracking.
               </p>
             </div>
           </div>
@@ -432,17 +384,11 @@
             <figure class="rounded-xl border border-slate-200 bg-slate-900 overflow-hidden shadow-sm flex flex-col">
               <div class="relative aspect-video bg-slate-100 overflow-hidden group">
                 <img
-                  src="IMG_0097.jpg"
-                  alt="AIAA RC Foam Biplane completed airframe with motor and propeller"
-                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/f87171?text=AIAA+RC+Biplane+Build+(IMG_0097.jpg)';"
+                  src="plane front.jpg"
+                  alt="AIAA RC Foam Biplane completed airframe front view with motor and propeller"
+                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/f87171?text=plane+front.jpg';"
                   class="preview-element w-full h-full object-cover"
                 />
-                <!-- Subtle Replace Media Button -->
-                <label class="absolute top-2.5 right-2.5 z-20 px-2.5 py-1 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white text-[11px] font-mono cursor-pointer backdrop-blur-sm border border-slate-700/80 opacity-85 hover:opacity-100 transition flex items-center gap-1.5">
-                  <i class="fa-solid fa-arrows-rotate text-red-400"></i>
-                  <span>Replace media</span>
-                  <input type="file" accept="image/*,video/*" onchange="previewMedia(this, true)" class="hidden" />
-                </label>
               </div>
               <figcaption class="px-4 py-3 bg-slate-900 text-slate-200 text-xs font-mono leading-relaxed border-t border-slate-800">
                 <span class="text-red-400 font-semibold">FIG 3.1 //</span> Assembled RC Foam Biplane — Front-Mounted Brushless Motor, Propeller, Interplane Struts &amp; Landing Gear
@@ -453,17 +399,11 @@
             <figure class="rounded-xl border border-slate-200 bg-slate-900 overflow-hidden shadow-sm flex flex-col">
               <div class="relative aspect-video bg-slate-100 overflow-hidden group">
                 <img
-                  src="IMG_0083.jpg"
-                  alt="Overhead view of AIAA RC Foam Biplane wings, fuselage, and tail control surfaces"
-                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/f87171?text=Biplane+Planform+View+(IMG_0083.jpg)';"
+                  src="plane back.jpg"
+                  alt="Overhead and rear view of AIAA RC Foam Biplane wings, fuselage, and tail control surfaces"
+                  onerror="this.onerror=null; this.src='https://placehold.co/800x450/0f172a/f87171?text=plane+back.jpg';"
                   class="preview-element w-full h-full object-cover"
                 />
-                <!-- Subtle Replace Media Button -->
-                <label class="absolute top-2.5 right-2.5 z-20 px-2.5 py-1 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white text-[11px] font-mono cursor-pointer backdrop-blur-sm border border-slate-700/80 opacity-85 hover:opacity-100 transition flex items-center gap-1.5">
-                  <i class="fa-solid fa-arrows-rotate text-red-400"></i>
-                  <span>Replace media</span>
-                  <input type="file" accept="image/*,video/*" onchange="previewMedia(this, true)" class="hidden" />
-                </label>
               </div>
               <figcaption class="px-4 py-3 bg-slate-900 text-slate-200 text-xs font-mono leading-relaxed border-t border-slate-800">
                 <span class="text-red-400 font-semibold">FIG 3.2 //</span> Top-Down Airframe Layout — Wing Alignment, Thin Plywood Ailerons, Fuselage Taper &amp; Tail Control Linkages
@@ -472,17 +412,23 @@
           </div>
 
           <!-- Technical Breakdown -->
-          <div class="mt-6 pt-6 border-t border-slate-100 grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+          <div class="mt-6 pt-6 border-t border-slate-100 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
             <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70">
-              <h4 class="font-semibold text-slate-900 text-xs font-mono uppercase tracking-wider text-red-700 mb-1.5">Aerodynamic Sizing &amp; Layout</h4>
+              <h4 class="font-semibold text-xs font-mono uppercase tracking-wider text-red-700 mb-1.5">Planform &amp; Stability Sizing</h4>
               <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Sized biplane wing geometry, fuselage proportions, and control surfaces to balance lift generation, static stability, and lightweight handling.
+                Evaluated wing area, aspect ratio, biplane layout, and static stability margins to meet payload and maneuverability targets.
               </p>
             </div>
             <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70">
-              <h4 class="font-semibold text-slate-900 text-xs font-mono uppercase tracking-wider text-red-700 mb-1.5">Foam Airframe &amp; Plywood Ailerons</h4>
+              <h4 class="font-semibold text-xs font-mono uppercase tracking-wider text-red-700 mb-1.5">Airframe &amp; Control Surfaces</h4>
               <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Constructed a lightweight foam airframe reinforced with interplane struts and landing gear, using small-thickness plywood for the ailerons.
+                Built the foam fuselage and wings with interplane struts and thin plywood ailerons for lightweight, crisp control deflection.
+              </p>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/70">
+              <h4 class="font-semibold text-xs font-mono uppercase tracking-wider text-red-700 mb-1.5">Propulsion &amp; Integration</h4>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                Integrated front-mounted brushless motor, propeller, landing gear, and tail control linkages into a compact serviceable airframe.
               </p>
             </div>
           </div>
@@ -513,7 +459,7 @@
           </div>
           <div class="flex flex-wrap gap-2 text-xs font-mono">
             <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">SolidWorks</span>
-            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">FEA</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">FEA (Finite Element Analysis)</span>
             <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Ansys</span>
             <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">CFD (Computational Fluid Dynamics)</span>
             <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Blender</span>
@@ -530,11 +476,14 @@
             <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slate-900">Software &amp; Embedded</h3>
           </div>
           <div class="flex flex-wrap gap-2 text-xs font-mono">
-            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Composite Glassing (Epoxy + 4 oz Fiberglass)</span>
-            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Foam Surfboard Shaping</span>
-            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">3D Printing (PETG)</span>
-            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">RC Foam &amp; Plywood Airframe Build</span>
-            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Woodworking</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Swift / iOS</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Apple Vision</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">DJI Mobile SDK</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Claude Code</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Codex</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Antigravity</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Eclipse</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Visual Studio Code</span>
           </div>
         </div>
 
@@ -547,11 +496,11 @@
             <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slate-900">Fabrication &amp; Prototyping</h3>
           </div>
           <div class="flex flex-wrap gap-2 text-xs font-mono">
-            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Composite / Fiberglass Layup</span>
-            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Foam Airframe Prototyping</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Fiberglass &amp; Epoxy Layup</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Foam / Composite Build</span>
             <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">3D Printing (PETG)</span>
-            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Surfboard Shaping</span>
-            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">RC Electronics Integration</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">RC Electronics &amp; Integration</span>
+            <span class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700">Woodworking</span>
           </div>
         </div>
       </div>
@@ -579,28 +528,25 @@
             <span>logan.rogers239@gmail.com</span>
           </a>
 
-          <a href="tel:+19106606945"
+          <a href="tel:9106606945"
              class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 transition flex items-center gap-2 font-mono">
             <i class="fa-solid fa-phone text-emerald-400"></i>
             <span>910-660-6945</span>
           </a>
 
-          <!-- GitHub URL -->
           <a href="https://github.com/loganrogers239" target="_blank" rel="noopener noreferrer"
              class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 transition flex items-center gap-2">
             <i class="fa-brands fa-github"></i>
             <span>GitHub</span>
           </a>
 
-          <!-- LinkedIn URL -->
           <a href="https://www.linkedin.com/in/logan-rogers-5932a4351/" target="_blank" rel="noopener noreferrer"
              class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 transition flex items-center gap-2">
             <i class="fa-brands fa-linkedin text-sky-400"></i>
             <span>LinkedIn</span>
           </a>
 
-          <!-- REPLACE WITH YOUR RESUME PDF PATH -->
-          <a href="#resume-placeholder" onclick="showToast('Update href with your Resume PDF filename when hosting.'); return false;"
+          <a href="Logan_Rogers_Resume.pdf" target="_blank" rel="noopener noreferrer"
              class="px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-mono text-xs font-semibold transition flex items-center gap-2">
             <i class="fa-solid fa-file-pdf"></i>
             <span>Resume PDF</span>
@@ -613,21 +559,15 @@
   <!-- FOOTER -->
   <footer class="bg-slate-950 text-slate-400 border-t border-slate-800/80 py-6">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono">
-      <div>&copy; 2026 Logan Rogers &bull; B.S. Aerospace Engineering, NC State University</div>
+      <div>&copy; 2026 Logan Rogers &bull; NC State University</div>
       <div class="flex items-center gap-5">
-        <a href="mailto:logan.rogers239@gmail.com" class="hover:text-white transition">Email</a>
-        <a href="tel:9106606945" class="hover:text-white transition">Phone</a>
         <a href="https://github.com/loganrogers239" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">GitHub</a>
         <a href="https://www.linkedin.com/in/logan-rogers-5932a4351/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a>
+        <a href="mailto:logan.rogers239@gmail.com" class="hover:text-white transition">Email</a>
+        <a href="Logan_Rogers_Resume.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Resume PDF</a>
       </div>
     </div>
   </footer>
-
-  <!-- Toast Banner -->
-  <div id="toast-banner" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 bg-slate-900 text-white border border-slate-700 px-4 py-2.5 rounded-xl shadow-xl text-xs font-mono flex items-center gap-2">
-    <i class="fa-solid fa-circle-info text-sky-400"></i>
-    <span id="toast-message">Notification</span>
-  </div>
 
   <script>
     // Mobile menu toggle
@@ -642,22 +582,7 @@
       });
     }
 
-    // Toast notification banner
-    function showToast(msg) {
-      const banner = document.getElementById('toast-banner');
-      const text = document.getElementById('toast-message');
-      if (!banner || !text) return;
-      text.textContent = msg;
-      banner.classList.remove('opacity-0', 'translate-y-2');
-      banner.classList.add('opacity-100', 'translate-y-0');
-      clearTimeout(showToast._timer);
-      showToast._timer = setTimeout(() => {
-        banner.classList.add('opacity-0', 'translate-y-2');
-        banner.classList.remove('opacity-100', 'translate-y-0');
-      }, 2800);
-    }
-
-    // Replace local image or video preview dynamically
+    // Editor-only media preview helper (stripped automatically on clean GitHub Pages export)
     function previewMedia(input, isReplace) {
       const file = input.files && input.files[0];
       if (!file) return;
@@ -687,7 +612,6 @@
         if (existing) existing.replaceWith(img);
         else container.prepend(img);
       }
-      showToast((isReplace ? 'Replaced media with ' : 'Loaded ') + file.name);
       if (window.parent && window.parent !== window) {
         window.parent.postMessage({ type: 'MEDIA_REPLACED', name: file.name }, '*');
       }
@@ -697,8 +621,7 @@
     window.addEventListener('message', (event) => {
       const data = event.data || {};
       if (data.type === 'SET_DIRECT_EDIT') {
-        const enabled = Boolean(data.enabled);
-        document.body.contentEditable = enabled ? 'true' : 'false';
+        document.body.contentEditable = Boolean(data.enabled) ? 'true' : 'false';
       }
     });
 
